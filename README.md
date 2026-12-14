@@ -86,18 +86,31 @@ Event-driven and webhook contracts.
 
 - [Carestack Webhooks](https://apis.io/asyncapis/carestack/carestack-webhooks/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CareStack API Rules](https://apis.io/rules/carestack/carestack-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Carestack Domain Security](https://apis.io/security/carestack/carestack-domain-security/)
-- [Carestack Trust Center](https://apis.io/security/carestack/carestack-trust-center/)
+- [CareStack Domain Security](https://apis.io/security/carestack/carestack-domain-security/)
+- [CareStack Trust Center](https://apis.io/security/carestack/carestack-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [CareStack Plans Pricing](https://apis.io/plans/carestack/carestack-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.carestack.com)
+- [Website](https://carestack.com)
+- [API reference](https://developer.carestack.com/documentation/reference)
 - [Pricing](https://carestack.com/pricing)
 - [Sign up](https://carestack.com/demo)
 - [Support](https://carestack.com/support)
@@ -108,18 +121,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 35.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 64.3 |
 | Contract quality | 39.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 60.5 |
+| Access clarity | 68.1 |
 
-**Agent readiness 17.3** — agent-aware
+**Agent readiness 16.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -132,7 +145,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -142,8 +155,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.8** — Health
+**Regulatory alignment 14.1** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/carestack/](https://apis.io/providers/carestack/).
 
